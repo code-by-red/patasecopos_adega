@@ -1,0 +1,62 @@
+📋 TEMPLATE PARA COPIAR E COLAR NA PLANILHA GOOGLE SHEETS
+
+🔗 SUA PLANILHA: https://docs.google.com/spreadsheets/d/1OeL-dWEGQvntk9tkjyR3t_dkmvK_RSODrq_N9GnCT0Q
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📦 ABA 1: PRODUTOS (Copie e cole exatamente assim)
+
+id	nome	preco	estoque	categoria
+1	Vinho Tinto Merlot	89.90	15	Vinhos
+2	Cerveja Artesanal IPA	12.90	48	Cervejas
+3	Whisky Escocês 12 Anos	189.90	8	Whisky
+4	Vodka Premium	79.90	25	Vodka
+5	Gin Tônico Premium	45.90	32	Gin
+6	Champanhe Francês	159.90	12	Espumantes
+7	Cachaça Premium	35.90	40	Cachaça
+8	Vinho Branco Sauvignon Blanc	67.90	18	Vinhos
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 ABA 2: ESTOQUE (Copie e cole exatamente assim)
+
+id	nome	estoque_atual	ultima_atualizacao
+1	Vinho Tinto Merlot	15	=AGORA()
+2	Cerveja Artesanal IPA	48	=AGORA()
+3	Whisky Escocês 12 Anos	8	=AGORA()
+4	Vodka Premium	25	=AGORA()
+5	Gin Tônico Premium	32	=AGORA()
+6	Champanhe Francês	12	=AGORA()
+7	Cachaça Premium	40	=AGORA()
+8	Vinho Branco Sauvignon Blanc	18	=AGORA()
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛒 ABA 3: PEDIDOS (Copie e cole exatamente assim)
+
+pedido_id	data	cliente	telefone	total	status
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 PASSOS FINAIS:
+
+1️⃣ Abra sua planilha: https://docs.google.com/spreadsheets/d/1OeL-dWEGQvntk9tkjyR3t_dkmvK_RSODrq_N9GnCT0Q
+
+2️⃣ Renomeie as 3 abas para:
+   - PRODUTOS
+   - ESTOQUE  
+   - PEDIDOS
+
+3️⃣ Em cada aba, copie e cole o conteúdo correspondente acima
+
+4️⃣ Compartilhe a planilha com: patas-e-copos-adega@patas-e-copos-adega.iam.gserviceaccount.com
+
+5️⃣ Dê permissão de "Editor"
+
+6️⃣ Teste no site!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚠️ IMPORTANTE:
+- NÃO MUDAR NOMES DAS COLUNAS!
+- Use ponto nos preços: 12.90 (não 12,90)
+- Use apenas números no estoque
+- Mantenha as categorias padronizadas
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ PRONTO! Seu sistema estará funcionando em 5 minutos!

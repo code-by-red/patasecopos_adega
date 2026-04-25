@@ -1,0 +1,62 @@
+📋 DADOS PARA COPIAR E COLAR NA PLANILHA GOOGLE SHEETS
+
+🔗 SUA PLANILHA: https://docs.google.com/spreadsheets/d/1OeL-dWEGQvntk9tkjyR3t_dkmvK_RSODrq_N9GnCT0Q
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📦 ABA: PRODUTOS
+Copie tudo abaixo e cole na aba PRODUTOS (começando na célula A1):
+
+id	nome	preco	estoque	categoria
+1	Vinho Tinto Merlot	89.90	15	Vinhos
+2	Cerveja Artesanal IPA	12.90	48	Cervejas
+3	Whisky Escocês 12 Anos	189.90	8	Whisky
+4	Vodka Premium	79.90	25	Vodka
+5	Gin Tônico Premium	45.90	32	Gin
+6	Champanhe Francês	159.90	12	Espumantes
+7	Cachaça Premium	35.90	40	Cachaça
+8	Vinho Branco Sauvignon Blanc	67.90	18	Vinhos
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 ABA: ESTOQUE
+Copie tudo abaixo e cole na aba ESTOQUE (começando na célula A1):
+
+id	nome	estoque_atual	ultima_atualizacao
+1	Vinho Tinto Merlot	15	25/01/2024 20:30:00
+2	Cerveja Artesanal IPA	48	25/01/2024 20:30:00
+3	Whisky Escocês 12 Anos	8	25/01/2024 20:30:00
+4	Vodka Premium	25	25/01/2024 20:30:00
+5	Gin Tônico Premium	32	25/01/2024 20:30:00
+6	Champanhe Francês	12	25/01/2024 20:30:00
+7	Cachaça Premium	40	25/01/2024 20:30:00
+8	Vinho Branco Sauvignon Blanc	18	25/01/2024 20:30:00
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛒 ABA: PEDIDOS
+Copie tudo abaixo e cole na aba PEDIDOS (começando na célula A1):
+
+pedido_id	data	cliente	telefone	total	status
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 INSTRUÇÕES FINAIS:
+
+1️⃣ Abra sua planilha: https://docs.google.com/spreadsheets/d/1OeL-dWEGQvntk9tkjyR3t_dkmvK_RSODrq_N9GnCT0Q
+
+2️⃣ Crie 3 abas (se ainda não existirem):
+   - PRODUTOS
+   - ESTOQUE
+   - PEDIDOS
+
+3️⃣ Em cada aba, selecione a célula A1 e cole os dados correspondentes acima
+
+4️⃣ Verifique se o email patas-e-copos-adega@patas-e-copos-adega.iam.gserviceaccount.com tem acesso de editor
+
+5️⃣ Teste no site: http://localhost:5090
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ PRONTO! Seu sistema estará funcionando em 5 minutos!
+
+⚠️ IMPORTANTE:
+- Use TAB entre as colunas (não espaços)
+- Use ponto nos preços: 89.90 (não 89,90)
+- Mantenha os nomes das colunas exatamente como estão
+- A aba PEDIDOS ficará vazia no início (será preenchida automaticamente)

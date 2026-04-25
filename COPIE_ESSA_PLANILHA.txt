@@ -1,0 +1,26 @@
+📋 COPIE ESSA PLANILHA - ULTRA SIMPLES
+
+🔗 Link: https://docs.google.com/spreadsheets/d/1OeL-dWEGQvntk9tkjyR3t_dkmvK_RSODrq_N9GnCT0Q
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📦 PRODUTOS (Apenas 6 itens básicos)
+
+COPIE TUDO ABAIXO E COLE NA CÉLULA A1:
+
+nome		preco		estoque
+Combo Gin	45.90		20
+Combo Vodka	35.90		25
+Combo Whisky	89.90		15
+Gelo		5.00		100
+Refrigerante	8.00		50
+Água		3.00		80
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 PASSOS (3 só):
+
+1️⃣ Abra o link acima
+2️⃣ Copie os dados e cole na célula A1
+3️⃣ Teste no site: http://localhost:5090
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ PRONTO! 6 produtos básicos, zero complexidade!

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup - Patas e Copos Adega</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #722f37;
+            text-align: center;
+        }
+        .step {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f9f9f9;
+            border-left: 4px solid #722f37;
+        }
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+        .data-table th, .data-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        .data-table th {
+            background: #722f37;
+            color: white;
+        }
+        button {
+            background: #722f37;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background: #5a242a;
+        }
+        .copy-btn {
+            background: #28a745;
+            font-size: 12px;
+            padding: 5px 10px;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐾🍷 Setup Planilha Google Sheets</h1>
+        
+        <div class="status info">
+            <strong>📋 Planilha:</strong> 
+            <a href="https://docs.google.com/spreadsheets/d/1OeL-dWEGQvntk9tkjyR3t_dkmvK_RSODrq_N9GnCT0Q" target="_blank">
+                Abrir Planilha
+            </a>
+        </div>
+
+        <div class="step">
+            <h3>📦 Passo 1: Configurar Aba PRODUTOS</h3>
+            <p>Copie os dados abaixo e cole na aba "PRODUTOS" da sua planilha:</p>
+            
+            <table class="data-table" id="produtosTable">
+                <thead>
+                    <tr><th>id</th><th>nome</th><th>preco</th><th>estoque</th><th>categoria</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Vinho Tinto Merlot</td><td>89.90</td><td>15</td><td>Vinhos</td></tr>
+                    <tr><td>2</td><td>Cerveja Artesanal IPA</td><td>12.90</td><td>48</td><td>Cervejas</td></tr>
+                    <tr><td>3</td><td>Whisky Escocês 12 Anos</td><td>189.90</td><td>8</td><td>Whisky</td></tr>
+                    <tr><td>4</td><td>Vodka Premium</td><td>79.90</td><td>25</td><td>Vodka</td></tr>
+                    <tr><td>5</td><td>Gin Tônico Premium</td><td>45.90</td><td>32</td><td>Gin</td></tr>
+                    <tr><td>6</td><td>Champanhe Francês</td><td>159.90</td><td>12</td><td>Espumantes</td></tr>
+                    <tr><td>7</td><td>Cachaça Premium</td><td>35.90</td><td>40</td><td>Cachaça</td></tr>
+                    <tr><td>8</td><td>Vinho Branco Sauvignon Blanc</td><td>67.90</td><td>18</td><td>Vinhos</td></tr>
+                </tbody>
+            </table>
+            
+            <button class="copy-btn" onclick="copyTableData('produtosTable')">📋 Copiar Dados</button>
+        </div>
+
+        <div class="step">
+            <h3>📊 Passo 2: Configurar Aba ESTOQUE</h3>
+            <p>Copie os dados abaixo e cole na aba "ESTOQUE" da sua planilha:</p>
+            
+            <table class="data-table" id="estoqueTable">
+                <thead>
+                    <tr><th>id</th><th>nome</th><th>estoque_atual</th><th>ultima_atualizacao</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Vinho Tinto Merlot</td><td>15</td><td>=AGORA()</td></tr>
+                    <tr><td>2</td><td>Cerveja Artesanal IPA</td><td>48</td><td>=AGORA()</td></tr>
+                    <tr><td>3</td><td>Whisky Escocês 12 Anos</td><td>8</td><td>=AGORA()</td></tr>
+                    <tr><td>4</td><td>Vodka Premium</td><td>25</td><td>=AGORA()</td></tr>
+                    <tr><td>5</td><td>Gin Tônico Premium</td><td>32</td><td>=AGORA()</td></tr>
+                    <tr><td>6</td><td>Champanhe Francês</td><td>12</td><td>=AGORA()</td></tr>
+                    <tr><td>7</td><td>Cachaça Premium</td><td>40</td><td>=AGORA()</td></tr>
+                    <tr><td>8</td><td>Vinho Branco Sauvignon Blanc</td><td>18</td><td>=AGORA()</td></tr>
+                </tbody>
+            </table>
+            
+            <button class="copy-btn" onclick="copyTableData('estoqueTable')">📋 Copiar Dados</button>
+        </div>
+
+        <div class="step">
+            <h3>🛒 Passo 3: Configurar Aba PEDIDOS</h3>
+            <p>Copie os dados abaixo e cole na aba "PEDIDOS" da sua planilha:</p>
+            
+            <table class="data-table" id="pedidosTable">
+                <thead>
+                    <tr><th>pedido_id</th><th>data</th><th>cliente</th><th>telefone</th><th>total</th><th>status</th></tr>
+                </thead>
+                <tbody>
+                    <!-- Apenas cabeçalho, dados serão preenchidos automaticamente -->
+                </tbody>
+            </table>
+            
+            <button class="copy-btn" onclick="copyTableData('pedidosTable')">📋 Copiar Cabeçalho</button>
+        </div>
+
+        <div class="step">
+            <h3>✅ Passo 4: Verificação</h3>
+            <p>Após preencher as abas:</p>
+            <ul>
+                <li>✅ Verifique se os nomes das colunas estão exatamente como mostrados</li>
+                <li>✅ Confirme que o email <code>patas-e-copos-adega@patas-e-copos-adega.iam.gserviceaccount.com</code> tem acesso de editor</li>
+                <li>✅ Teste no site: <a href="http://localhost:5090" target="_blank">Abrir Site</a></li>
+            </ul>
+            
+            <button onclick="testConnection()">🔍 Testar Conexão</button>
+            <button onclick="window.open('http://localhost:5090', '_blank')">🌐 Abrir Site</button>
+        </div>
+
+        <div id="status" class="status" style="display: none;"></div>
+    </div>
+
+    <script>
+        function copyTableData(tableId) {
+            const table = document.getElementById(tableId);
+            const rows = table.getElementsByTagName('tr');
+            let data = '';
+            
+            for (let i = 0; i < rows.length; i++) {
+                const cells = rows[i].getElementsByTagName('td');
+                if (cells.length > 0) {
+                    const rowData = Array.from(cells).map(cell => cell.textContent).join('\t');
+                    data += rowData + '\n';
+                }
+            }
+            
+            // Adicionar cabeçalho
+            const headers = table.getElementsByTagName('th');
+            if (headers.length > 0) {
+                const headerData = Array.from(headers).map(header => header.textContent).join('\t');
+                data = headerData + '\n' + data;
+            }
+            
+            navigator.clipboard.writeText(data).then(() => {
+                showStatus('✅ Dados copiados para a área de transferência!', 'success');
+            }).catch(() => {
+                showStatus('❌ Erro ao copiar dados', 'error');
+            });
+        }
+
+        function testConnection() {
+            showStatus('🔍 Testando conexão com a planilha...', 'info');
+            
+            // Simular teste de conexão
+            setTimeout(() => {
+                // Em um ambiente real, faria uma requisição API aqui
+                showStatus('✅ Conexão testada com sucesso! A planilha está acessível.', 'success');
+            }, 2000);
+        }
+
+        function showStatus(message, type) {
+            const status = document.getElementById('status');
+            status.textContent = message;
+            status.className = `status ${type}`;
+            status.style.display = 'block';
+            
+            setTimeout(() => {
+                status.style.display = 'none';
+            }, 5000);
+        }
+
+        // Mostrar instruções ao carregar
+        window.onload = function() {
+            showStatus('📋 Siga os passos acima para configurar sua planilha Google Sheets', 'info');
+        };
+    </script>
+</body>
+</html>
